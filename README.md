@@ -14,13 +14,13 @@ x install git-cinnabar
 
 ## Code insight
 
-Total: **22,813** lines of code across **73** files in the top 5 languages.
+Total: **22,784** lines of code across **73** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 17,309 | 545 | 1,695 | 32 |
-| Python | 3,512 | 132 | 512 | 20 |
-| C | 1,082 | 100 | 191 | 8 |
+| Rust | 17,261 | 544 | 1,690 | 32 |
+| Python | 3,525 | 132 | 513 | 20 |
+| C | 1,085 | 100 | 190 | 8 |
 | Makefile | 365 | 18 | 94 | 3 |
 | CHeader | 310 | 28 | 102 | 10 |
 
@@ -32,7 +32,7 @@ Total: **22,813** lines of code across **73** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.7.5` (2026-09-01)
-- **Last commit**: 2026-10-31
+- **Last commit**: 2026-11-29
 - **Assets in release**: 5
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **22,813** lines of code across **73** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 31 · **Open PRs**: 1 · **Closed issues**: 260 · **Open issues**: 32 · **Commits**: 3698
+- **Releases**: 44 · **Merged PRs**: 31 · **Open PRs**: 1 · **Closed issues**: 260 · **Open issues**: 32 · **Commits**: 3713
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 0 | 0 | 1 | 11 |
-| last60d | 2026-09-29 | 0 | 0 | 0 | 0 | 1 | 11 |
-| 90d | 2026-08-30 | 1 | 0 | 0 | 0 | 1 | 18 |
-| last180d | 2026-06-01 | 1 | 0 | 0 | 1 | 1 | 37 |
-| 360d | 2025-12-03 | 2 | 0 | 1 | 2 | 3 | 57 |
-| last720d | 2024-12-08 | 6 | 4 | 1 | 8 | 4 | 214 |
+| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 1 | 12 |
+| last60d | 2026-09-30 | 0 | 0 | 0 | 0 | 1 | 26 |
+| 90d | 2026-08-31 | 1 | 0 | 0 | 0 | 1 | 26 |
+| last180d | 2026-06-02 | 1 | 0 | 0 | 1 | 1 | 51 |
+| 360d | 2025-12-04 | 2 | 0 | 1 | 2 | 3 | 72 |
+| last720d | 2024-12-09 | 6 | 4 | 1 | 7 | 4 | 229 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for git-cinnabar lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:00:37Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:29:40Z._
