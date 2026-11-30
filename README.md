@@ -14,12 +14,12 @@ x install git-cinnabar
 
 ## Code insight
 
-Total: **22,784** lines of code across **73** files in the top 5 languages.
+Total: **22,936** lines of code across **73** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 17,261 | 544 | 1,690 | 32 |
-| Python | 3,525 | 132 | 513 | 20 |
+| Rust | 17,412 | 550 | 1,698 | 32 |
+| Python | 3,526 | 132 | 514 | 20 |
 | C | 1,085 | 100 | 190 | 8 |
 | Makefile | 365 | 18 | 94 | 3 |
 | CHeader | 310 | 28 | 102 | 10 |
@@ -41,18 +41,18 @@ Total: **22,784** lines of code across **73** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 31 · **Open PRs**: 1 · **Closed issues**: 260 · **Open issues**: 32 · **Commits**: 3713
+- **Releases**: 44 · **Merged PRs**: 31 · **Open PRs**: 1 · **Closed issues**: 260 · **Open issues**: 32 · **Commits**: 3735
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 1 | 12 |
-| last60d | 2026-09-30 | 0 | 0 | 0 | 0 | 1 | 26 |
-| 90d | 2026-08-31 | 1 | 0 | 0 | 0 | 1 | 26 |
-| last180d | 2026-06-02 | 1 | 0 | 0 | 1 | 1 | 51 |
-| 360d | 2025-12-04 | 2 | 0 | 1 | 2 | 3 | 72 |
-| last720d | 2024-12-09 | 6 | 4 | 1 | 7 | 4 | 229 |
+| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 1 | 34 |
+| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 1 | 48 |
+| 90d | 2026-09-01 | 1 | 0 | 0 | 0 | 1 | 48 |
+| last180d | 2026-06-03 | 1 | 0 | 0 | 1 | 1 | 73 |
+| 360d | 2025-12-05 | 2 | 0 | 1 | 2 | 3 | 94 |
+| last720d | 2024-12-10 | 6 | 3 | 1 | 7 | 4 | 251 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for git-cinnabar lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:29:40Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:55:35Z._
