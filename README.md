@@ -47,12 +47,12 @@ Total: **22,936** lines of code across **73** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 1 | 34 |
-| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 1 | 48 |
-| 90d | 2026-09-01 | 1 | 0 | 0 | 0 | 1 | 48 |
-| last180d | 2026-06-03 | 1 | 0 | 0 | 1 | 1 | 73 |
-| 360d | 2025-12-05 | 2 | 0 | 1 | 2 | 3 | 94 |
-| last720d | 2024-12-10 | 6 | 3 | 1 | 7 | 4 | 251 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 1 | 34 |
+| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 1 | 48 |
+| 90d | 2026-09-02 | 0 | 0 | 0 | 0 | 1 | 48 |
+| last180d | 2026-06-04 | 1 | 0 | 0 | 1 | 1 | 73 |
+| 360d | 2025-12-06 | 2 | 0 | 1 | 2 | 3 | 94 |
+| last720d | 2024-12-11 | 6 | 3 | 1 | 7 | 4 | 251 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for git-cinnabar lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:55:35Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:38:41Z._
