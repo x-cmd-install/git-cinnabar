@@ -1,25 +1,27 @@
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: git-cinnabar
+- repo: openbsd
+  srcname: devel/git-cinnabar
   binname: git-cinnabar
-  visiblename: git-cinnabar
+  visiblename: devel/git-cinnabar
   version: 0.7.5
-  origversion: 0.7.5-1
-  status: newest
-  summary: Git remote helper to interact with Mercurial repositories
-  licenses:
-    - GPL-2.0-only AND MPL-2.0
-- repo: nix_stable_24_05
-  srcname: git-cinnabar
-  visiblename: git-cinnabar
-  version: 0.6.3
   origversion: null
-  status: outdated
+  status: newest
   summary: git remote helper to interact with mercurial repositories
   maintainers:
-    - hi@alyssa.is
-  licenses:
-    - GPL-2.0-only
+    - ports@openbsd.org
+  categories:
+    - devel
+- repo: pkgsrc_2026_2
+  srcname: devel/git-cinnabar
+  binname: git-cinnabar
+  visiblename: devel/git-cinnabar
+  version: 0.7.0beta2
+  origversion: 0.7.0beta2nb7
+  status: outdated
+  summary: Remote helper to use mercurial repositories with git
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - devel
 - repo: altsisyphus
   srcname: git-cinnabar
   binnames:
@@ -238,6 +240,28 @@
   summary: Git remote helper to interact with Mercurial repositories
   licenses:
     - GPL-2.0-only AND MPL-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: git-cinnabar
+  binname: git-cinnabar
+  visiblename: git-cinnabar
+  version: 0.7.5
+  origversion: 0.7.5-1
+  status: newest
+  summary: Git remote helper to interact with Mercurial repositories
+  licenses:
+    - GPL-2.0-only AND MPL-2.0
+- repo: nix_stable_24_05
+  srcname: git-cinnabar
+  visiblename: git-cinnabar
+  version: 0.6.3
+  origversion: null
+  status: outdated
+  summary: git remote helper to interact with mercurial repositories
+  maintainers:
+    - hi@alyssa.is
+  licenses:
+    - GPL-2.0-only
 - repo: nix_stable_24_11
   srcname: git-cinnabar
   visiblename: git-cinnabar
@@ -304,30 +328,6 @@
     - hi@alyssa.is
   licenses:
     - GPL-2.0-only
-- repo: openbsd
-  srcname: devel/git-cinnabar
-  binname: git-cinnabar
-  visiblename: devel/git-cinnabar
-  version: 0.7.5
-  origversion: null
-  status: newest
-  summary: git remote helper to interact with mercurial repositories
-  maintainers:
-    - ports@openbsd.org
-  categories:
-    - devel
-- repo: pkgsrc_2026_2
-  srcname: devel/git-cinnabar
-  binname: git-cinnabar
-  visiblename: devel/git-cinnabar
-  version: 0.7.0beta2
-  origversion: 0.7.0beta2nb7
-  status: outdated
-  summary: Remote helper to use mercurial repositories with git
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - devel
 - repo: pkgsrc_2026_3
   srcname: devel/git-cinnabar
   binname: git-cinnabar
