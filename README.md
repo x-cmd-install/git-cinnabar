@@ -47,12 +47,12 @@ Total: **22,938** lines of code across **73** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 32 |
-| last60d | 2026-10-24 | 0 | 0 | 0 | 0 | 1 | 49 |
-| 90d | 2026-09-24 | 0 | 0 | 0 | 0 | 1 | 49 |
-| last180d | 2026-06-26 | 1 | 0 | 0 | 1 | 1 | 74 |
-| 360d | 2025-12-28 | 2 | 0 | 0 | 2 | 2 | 95 |
-| last720d | 2025-01-02 | 6 | 3 | 1 | 6 | 3 | 237 |
+| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 32 |
+| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 1 | 49 |
+| 90d | 2026-09-25 | 0 | 0 | 0 | 0 | 1 | 49 |
+| last180d | 2026-06-27 | 1 | 0 | 0 | 1 | 1 | 74 |
+| 360d | 2025-12-29 | 2 | 0 | 0 | 2 | 2 | 95 |
+| last720d | 2025-01-03 | 6 | 3 | 1 | 6 | 3 | 237 |
 
 ## Release assets
 
@@ -64,16 +64,6 @@ Total: **22,938** lines of code across **73** files in the top 5 languages.
 | [git-cinnabar.macos.x86_64.tar.xz](https://github.com/glandium/git-cinnabar/releases/download/0.7.5/git-cinnabar.macos.x86_64.tar.xz) | 2.0 MiB | `native/darwin/x64` |
 | [git-cinnabar.windows.x86_64.zip](https://github.com/glandium/git-cinnabar/releases/download/0.7.5/git-cinnabar.windows.x86_64.zip) | 6.7 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **29** distros on [repology.org](https://repology.org/project/git-cinnabar). **8** are ✅ on the latest upstream release, **17** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.7.5` | ✅ latest |
-| Homebrew | `0.7.5` | ✅ latest |
-| Nix unstable | `0.7.3` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for git-cinnabar lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `git-cinnabar` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +73,4 @@ Install metadata for git-cinnabar lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:56:09Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:08:52Z._
