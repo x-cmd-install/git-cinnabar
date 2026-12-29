@@ -14,12 +14,12 @@ x install git-cinnabar
 
 ## Code insight
 
-Total: **22,938** lines of code across **73** files in the top 5 languages.
+Total: **22,941** lines of code across **73** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 17,414 | 550 | 1,699 | 32 |
-| Python | 3,526 | 132 | 514 | 20 |
+| Python | 3,529 | 132 | 514 | 20 |
 | C | 1,085 | 100 | 190 | 8 |
 | Makefile | 365 | 18 | 94 | 3 |
 | CHeader | 310 | 28 | 102 | 10 |
@@ -32,7 +32,7 @@ Total: **22,938** lines of code across **73** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.7.5` (2026-09-01)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-24
 - **Assets in release**: 5
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **22,938** lines of code across **73** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 31 · **Open PRs**: 1 · **Closed issues**: 260 · **Open issues**: 32 · **Commits**: 3736
+- **Releases**: 44 · **Merged PRs**: 31 · **Open PRs**: 1 · **Closed issues**: 260 · **Open issues**: 32 · **Commits**: 3737
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-28 | 0 | 0 | 0 | 0 | 1 | 38 |
-| 90d | 2026-09-28 | 0 | 0 | 0 | 0 | 1 | 49 |
-| last180d | 2026-06-30 | 1 | 0 | 0 | 1 | 1 | 63 |
-| 360d | 2026-01-01 | 2 | 0 | 0 | 2 | 2 | 95 |
-| last720d | 2025-01-06 | 6 | 3 | 1 | 6 | 3 | 237 |
+| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-30 | 0 | 0 | 0 | 0 | 1 | 39 |
+| 90d | 2026-09-30 | 0 | 0 | 0 | 0 | 1 | 50 |
+| last180d | 2026-07-02 | 1 | 0 | 0 | 1 | 1 | 64 |
+| 360d | 2026-01-03 | 2 | 0 | 0 | 2 | 2 | 96 |
+| last720d | 2025-01-08 | 6 | 3 | 1 | 6 | 3 | 234 |
 
 ## Release assets
 
@@ -64,6 +64,16 @@ Total: **22,938** lines of code across **73** files in the top 5 languages.
 | [git-cinnabar.macos.x86_64.tar.xz](https://github.com/glandium/git-cinnabar/releases/download/0.7.5/git-cinnabar.macos.x86_64.tar.xz) | 2.0 MiB | `native/darwin/x64` |
 | [git-cinnabar.windows.x86_64.zip](https://github.com/glandium/git-cinnabar/releases/download/0.7.5/git-cinnabar.windows.x86_64.zip) | 6.7 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **30** distros on [repology.org](https://repology.org/project/git-cinnabar). **8** are ✅ on the latest upstream release, **17** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.7.5` | ✅ latest |
+| Homebrew | `0.7.5` | ✅ latest |
+| Nix unstable | `0.7.3` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for git-cinnabar lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `git-cinnabar` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -73,4 +83,4 @@ Install metadata for git-cinnabar lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:38:47Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:09:00Z._

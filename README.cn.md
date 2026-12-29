@@ -14,12 +14,12 @@ x install git-cinnabar
 
 ## 代码洞察
 
-合计: **22,938** 行代码（覆盖前 5 种语言、共 **73** 个文件）。
+合计: **22,941** 行代码（覆盖前 5 种语言、共 **73** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Rust | 17,414 | 550 | 1,699 | 32 |
-| Python | 3,526 | 132 | 514 | 20 |
+| Python | 3,529 | 132 | 514 | 20 |
 | C | 1,085 | 100 | 190 | 8 |
 | Makefile | 365 | 18 | 94 | 3 |
 | CHeader | 310 | 28 | 102 | 10 |
@@ -32,7 +32,7 @@ x install git-cinnabar
 ## 发布
 
 - **最新版本**: `0.7.5` (2026-09-01)
-- **最近提交**: 2026-12-03
+- **最近提交**: 2026-12-24
 - **Release 含资产**: 5 个
 
 ## 流行度
@@ -41,18 +41,18 @@ x install git-cinnabar
 
 ## 累计统计
 
-- **发布数**: 44 · **已合并 PR**: 31 · **开放 PR**: 1 · **已关闭 issue**: 260 · **开放 issue**: 32 · **提交数**: 3736
+- **发布数**: 44 · **已合并 PR**: 31 · **开放 PR**: 1 · **已关闭 issue**: 260 · **开放 issue**: 32 · **提交数**: 3737
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-28 | 0 | 0 | 0 | 0 | 1 | 38 |
-| 90d | 2026-09-28 | 0 | 0 | 0 | 0 | 1 | 49 |
-| last180d | 2026-06-30 | 1 | 0 | 0 | 1 | 1 | 63 |
-| 360d | 2026-01-01 | 2 | 0 | 0 | 2 | 2 | 95 |
-| last720d | 2025-01-06 | 6 | 3 | 1 | 6 | 3 | 237 |
+| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-30 | 0 | 0 | 0 | 0 | 1 | 39 |
+| 90d | 2026-09-30 | 0 | 0 | 0 | 0 | 1 | 50 |
+| last180d | 2026-07-02 | 1 | 0 | 0 | 1 | 1 | 64 |
+| 360d | 2026-01-03 | 2 | 0 | 0 | 2 | 2 | 96 |
+| last720d | 2025-01-08 | 6 | 3 | 1 | 6 | 3 | 234 |
 
 ## Release 资产
 
@@ -64,6 +64,16 @@ x install git-cinnabar
 | [git-cinnabar.macos.x86_64.tar.xz](https://github.com/glandium/git-cinnabar/releases/download/0.7.5/git-cinnabar.macos.x86_64.tar.xz) | 2.0 MiB | `native/darwin/x64` |
 | [git-cinnabar.windows.x86_64.zip](https://github.com/glandium/git-cinnabar/releases/download/0.7.5/git-cinnabar.windows.x86_64.zip) | 6.7 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/git-cinnabar) 上共有 **30** 个发行版报告此项目。**8** 个 ✅ 已是最新上游版本，**17** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `0.7.5` | ✅ latest |
+| Homebrew | `0.7.5` | ✅ latest |
+| Nix unstable | `0.7.3` | ⚠️ outdated |
+
 ## 改进这些数据
 
 git-cinnabar 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `git-cinnabar` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -73,4 +83,4 @@ git-cinnabar 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T05:38:48Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:09:01Z._
